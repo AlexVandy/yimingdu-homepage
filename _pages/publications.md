@@ -11,8 +11,8 @@ author_profile: true
 
 ### Working Papers
 
-- “Bidding in the Shadow of Liquidity Constraints” (with Tong Li, Hidenori Takahashi, and Jun Zhao)
+- “Bidding in the Shadow of Liquidity Constraints” (with [Tong Li](https://my.vanderbilt.edu/tlwebpage/), [Hidenori Takahashi](https://sites.google.com/site/hidenoritakahashiutoronto/), and [Jun Zhao](https://profiles.laps.yorku.ca/profiles/zhaoj11/))
 
 ### Works in Progress
 
-- “Vertical Auctions” (with Tong Li, Hidenori Takahashi, and Jun Zhao)
+- “Vertical Auctions” (with [Tong Li](https://my.vanderbilt.edu/tlwebpage/), [Hidenori Takahashi](https://sites.google.com/site/hidenoritakahashiutoronto/), and [Jun Zhao](https://profiles.laps.yorku.ca/profiles/zhaoj11/))
