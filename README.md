@@ -1,3 +1,5 @@
 # Yiming Du
 
-Personal academic website built with [Hugo Blox](https://hugoblox.com). Live at https://alexvandy.github.io
+Personal academic website (plain HTML). Live at https://alexvandy.github.io
+
+Edit `index.html` to update content; CV is `files/YimingDu_CV.pdf`.

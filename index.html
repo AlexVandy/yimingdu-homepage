@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yiming Du</title>
+  <meta name="description" content="Yiming Du - Ph.D. Candidate in Economics, Vanderbilt University">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="site-title" href="#top">Yiming Du</a>
+    <nav>
+      <a href="#top" class="active">Home</a>
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="files/YimingDu_CV.pdf">CV</a>
+    </nav>
+  </aside>
+
+  <main id="top">
+    <h1>Yiming Du</h1>
+
+    <section class="intro">
+      <div class="intro-text">
+        <p>Ph.D. Candidate, Department of Economics, Vanderbilt University</p>
+        <p>Fields: Empirical Auctions, Industrial Organization, Applied Econometrics</p>
+        <p class="gap"><a href="files/YimingDu_CV.pdf">Curriculum Vitae (CV)</a></p>
+        <p><a href="mailto:yiming.du@vanderbilt.edu">yiming.du@vanderbilt.edu</a></p>
+        <p class="gap">Department of Economics, Vanderbilt University<br>415 Calhoun Hall, Nashville, TN 37235</p>
+      </div>
+      <img class="photo" src="images/profile.jpg" alt="Photo of Yiming Du">
+    </section>
+
+    <section>
+      <p>Education:</p>
+      <p>Ph.D. in Economics, Vanderbilt University (expected 2027)</p>
+      <p>Master of Economics, Vanderbilt University (2021)</p>
+      <p>B.A. in Economics, University of International Business and Economics (2016)</p>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+
+      <p>Job Market Paper:</p>
+      <p class="paper">Adverse Selection, Moral Hazard, and Work-Zone Safety: Evidence from Texas</p>
+
+      <p class="gap">Working Papers:</p>
+      <p class="paper">Bidding in the Shadow of Liquidity Constraints (with <a href="https://my.vanderbilt.edu/tlwebpage/">T. Li</a>, <a href="https://sites.google.com/site/hidenoritakahashiutoronto/">H. Takahashi</a>, and <a href="https://profiles.laps.yorku.ca/profiles/zhaoj11/">J. Zhao</a>)</p>
+
+      <p class="gap">Work in Progress:</p>
+      <p class="paper">Vertical Auctions (with <a href="https://my.vanderbilt.edu/tlwebpage/">T. Li</a>, <a href="https://sites.google.com/site/hidenoritakahashiutoronto/">H. Takahashi</a>, and <a href="https://profiles.laps.yorku.ca/profiles/zhaoj11/">J. Zhao</a>)</p>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+
+      <p>Teaching Assistant, Vanderbilt University:</p>
+      <p class="paper">Econometrics II (Ph.D.), Microeconometrics (Ph.D.), Political Economy of Institutions and Development, Money and Banking, Strategic Analysis</p>
+
+      <p class="gap">Teaching Assistant, Renmin University of China:</p>
+      <p class="paper">Big Data (M.A.), Basics of Accounting</p>
+
+      <p class="gap">Teaching Assistant, University of International Business and Economics:</p>
+      <p class="paper">Monetary Finance</p>
+    </section>
+
+    <footer>Last updated November 2026</footer>
+  </main>
+  <script>
+    // Highlight the sidebar link for the section currently in view
+    (function () {
+      var links = document.querySelectorAll('.sidebar nav a[href^="#"]');
+      var ids = ['top', 'research', 'teaching'];
+      function update() {
+        var current = 'top';
+        ids.forEach(function (id) {
+          var el = document.getElementById(id);
+          if (el && el.getBoundingClientRect().top < window.innerHeight * 0.35) current = id;
+        });
+        if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) current = 'teaching';
+        links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + current); });
+      }
+      window.addEventListener('scroll', update, { passive: true });
+      update();
+    })();
+  </script>
+</body>
+</html>
